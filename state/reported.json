@@ -13169,8 +13169,68 @@
    "reason_count": 1,
    "sport": "girls-basketball",
    "team": "Walnut"
+  },
+  "11/27/2026|football|dbrewer|tupelo|ecf50399-372a-4e49-9938-c286fb4a69b8": {
+   "fingerprint": "81d4baf3442fa352",
+   "first_reported": "2026-11-29T06:29:26-06:00",
+   "game_date": "11/27/2026",
+   "last_reported": "2026-11-29T06:29:26-06:00",
+   "player": "D. Brewer",
+   "reason_count": 1,
+   "sport": "football",
+   "team": "Tupelo"
+  },
+  "11/27/2026|football|kporter|heidelberg|afa7f93c-4770-498e-b703-18ad210913cd": {
+   "fingerprint": "4e1808de541d0124",
+   "first_reported": "2026-11-29T06:29:26-06:00",
+   "game_date": "11/27/2026",
+   "last_reported": "2026-11-29T06:29:26-06:00",
+   "player": "K. Porter",
+   "reason_count": 1,
+   "sport": "football",
+   "team": "Heidelberg"
+  },
+  "11/27/2026|football|lturnipseed|louisville|79f16593-d8ce-4a2a-8fba-aa4a24447838": {
+   "fingerprint": "323fb2c981dc8c4f",
+   "first_reported": "2026-11-29T06:29:26-06:00",
+   "game_date": "11/27/2026",
+   "last_reported": "2026-11-29T06:29:26-06:00",
+   "player": "L. Turnipseed",
+   "reason_count": 1,
+   "sport": "football",
+   "team": "Louisville"
+  },
+  "11/27/2026|football|sstewart|eastwebster|4b847613-0ed1-4aae-a685-7c71b1034da8": {
+   "fingerprint": "c8c47321704cc4c3",
+   "first_reported": "2026-11-29T06:29:26-06:00",
+   "game_date": "11/27/2026",
+   "last_reported": "2026-11-29T06:29:26-06:00",
+   "player": "S. Stewart",
+   "reason_count": 1,
+   "sport": "football",
+   "team": "East Webster"
+  },
+  "11/27/2026|football|trobinson|brandon|3d46deb0-6f62-4887-aedd-2074541024ae": {
+   "fingerprint": "3ed17a301a7bc192",
+   "first_reported": "2026-11-29T06:29:26-06:00",
+   "game_date": "11/27/2026",
+   "last_reported": "2026-11-29T06:29:26-06:00",
+   "player": "T. Robinson",
+   "reason_count": 1,
+   "sport": "football",
+   "team": "Brandon"
+  },
+  "11/27/2026|football|zjernigan|louisville|79f16593-d8ce-4a2a-8fba-aa4a24447838": {
+   "fingerprint": "34b7925cd02abbaa",
+   "first_reported": "2026-11-29T06:29:26-06:00",
+   "game_date": "11/27/2026",
+   "last_reported": "2026-11-29T06:29:26-06:00",
+   "player": "Z. Jernigan",
+   "reason_count": 2,
+   "sport": "football",
+   "team": "Louisville"
   }
  },
- "updated": "2026-11-27T06:56:59-06:00",
+ "updated": "2026-11-29T06:29:26-06:00",
  "version": 1
 }
