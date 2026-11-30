@@ -13170,6 +13170,26 @@
    "sport": "girls-basketball",
    "team": "Walnut"
   },
+  "11/27/2026|boys-basketball|kprice|jacksonacademy|aa1ace32-3183-434e-90fb-3239d73e5e74": {
+   "fingerprint": "1dbeeab1efc933aa",
+   "first_reported": "2026-11-30T06:34:48-06:00",
+   "game_date": "11/27/2026",
+   "last_reported": "2026-11-30T06:34:48-06:00",
+   "player": "K. Price",
+   "reason_count": 1,
+   "sport": "boys-basketball",
+   "team": "Jackson Academy"
+  },
+  "11/27/2026|football|aeades|kempercounty|4b847613-0ed1-4aae-a685-7c71b1034da8": {
+   "fingerprint": "a8f414bf34eef629",
+   "first_reported": "2026-11-30T06:34:48-06:00",
+   "game_date": "11/27/2026",
+   "last_reported": "2026-11-30T06:34:48-06:00",
+   "player": "A. Eades",
+   "reason_count": 2,
+   "sport": "football",
+   "team": "Kemper County"
+  },
   "11/27/2026|football|dbrewer|tupelo|ecf50399-372a-4e49-9938-c286fb4a69b8": {
    "fingerprint": "81d4baf3442fa352",
    "first_reported": "2026-11-29T06:29:26-06:00",
@@ -13179,6 +13199,16 @@
    "reason_count": 1,
    "sport": "football",
    "team": "Tupelo"
+  },
+  "11/27/2026|football|kbranham|westpoint|36e5ff28-d1bf-4890-8432-90f7c7016cb9": {
+   "fingerprint": "6e66792170173dc2",
+   "first_reported": "2026-11-30T06:34:48-06:00",
+   "game_date": "11/27/2026",
+   "last_reported": "2026-11-30T06:34:48-06:00",
+   "player": "K. Branham",
+   "reason_count": 1,
+   "sport": "football",
+   "team": "West Point"
   },
   "11/27/2026|football|kporter|heidelberg|afa7f93c-4770-498e-b703-18ad210913cd": {
    "fingerprint": "4e1808de541d0124",
@@ -13229,8 +13259,18 @@
    "reason_count": 2,
    "sport": "football",
    "team": "Louisville"
+  },
+  "11/27/2026|girls-basketball|kprice|jacksonacademy|aa1ace32-3183-434e-90fb-3239d73e5e74": {
+   "fingerprint": "1dbeeab1efc933aa",
+   "first_reported": "2026-11-30T06:34:48-06:00",
+   "game_date": "11/27/2026",
+   "last_reported": "2026-11-30T06:34:48-06:00",
+   "player": "K. Price",
+   "reason_count": 1,
+   "sport": "girls-basketball",
+   "team": "Jackson Academy"
   }
  },
- "updated": "2026-11-29T06:29:26-06:00",
+ "updated": "2026-11-30T06:34:48-06:00",
  "version": 1
 }
