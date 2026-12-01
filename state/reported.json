@@ -13190,6 +13190,16 @@
    "sport": "football",
    "team": "Kemper County"
   },
+  "11/27/2026|football|ahill|calhouncity|1632968b-5c43-4d40-ac1a-3e7a8e4ee054": {
+   "fingerprint": "81d4baf3442fa352",
+   "first_reported": "2026-12-01T06:47:11-06:00",
+   "game_date": "11/27/2026",
+   "last_reported": "2026-12-01T06:47:11-06:00",
+   "player": "A. Hill",
+   "reason_count": 1,
+   "sport": "football",
+   "team": "Calhoun City"
+  },
   "11/27/2026|football|dbrewer|tupelo|ecf50399-372a-4e49-9938-c286fb4a69b8": {
    "fingerprint": "81d4baf3442fa352",
    "first_reported": "2026-11-29T06:29:26-06:00",
@@ -13199,6 +13209,26 @@
    "reason_count": 1,
    "sport": "football",
    "team": "Tupelo"
+  },
+  "11/27/2026|football|gducksworth|hattiesburg|8bad2bf9-348b-43d7-986d-4224198ebdea": {
+   "fingerprint": "83c9fa7d0ea4464b",
+   "first_reported": "2026-12-01T06:47:11-06:00",
+   "game_date": "11/27/2026",
+   "last_reported": "2026-12-01T06:47:11-06:00",
+   "player": "G. Ducksworth",
+   "reason_count": 1,
+   "sport": "football",
+   "team": "Hattiesburg"
+  },
+  "11/27/2026|football|jbarnes|oakgrove|3d46deb0-6f62-4887-aedd-2074541024ae": {
+   "fingerprint": "81d4baf3442fa352",
+   "first_reported": "2026-12-01T06:47:11-06:00",
+   "game_date": "11/27/2026",
+   "last_reported": "2026-12-01T06:47:11-06:00",
+   "player": "J. Barnes",
+   "reason_count": 1,
+   "sport": "football",
+   "team": "Oak Grove"
   },
   "11/27/2026|football|kbranham|westpoint|36e5ff28-d1bf-4890-8432-90f7c7016cb9": {
    "fingerprint": "6e66792170173dc2",
@@ -13219,6 +13249,16 @@
    "reason_count": 1,
    "sport": "football",
    "team": "Heidelberg"
+  },
+  "11/27/2026|football|lcloy|wesson|afa7f93c-4770-498e-b703-18ad210913cd": {
+   "fingerprint": "81d4baf3442fa352",
+   "first_reported": "2026-12-01T06:47:11-06:00",
+   "game_date": "11/27/2026",
+   "last_reported": "2026-12-01T06:47:11-06:00",
+   "player": "L. Cloy",
+   "reason_count": 1,
+   "sport": "football",
+   "team": "Wesson"
   },
   "11/27/2026|football|lturnipseed|louisville|79f16593-d8ce-4a2a-8fba-aa4a24447838": {
    "fingerprint": "323fb2c981dc8c4f",
@@ -13250,6 +13290,16 @@
    "sport": "football",
    "team": "Brandon"
   },
+  "11/27/2026|football|xdennis|picayune|8bad2bf9-348b-43d7-986d-4224198ebdea": {
+   "fingerprint": "380ecfc7243ca600",
+   "first_reported": "2026-12-01T06:47:11-06:00",
+   "game_date": "11/27/2026",
+   "last_reported": "2026-12-01T06:47:11-06:00",
+   "player": "X. Dennis",
+   "reason_count": 1,
+   "sport": "football",
+   "team": "Picayune"
+  },
   "11/27/2026|football|zjernigan|louisville|79f16593-d8ce-4a2a-8fba-aa4a24447838": {
    "fingerprint": "34b7925cd02abbaa",
    "first_reported": "2026-11-29T06:29:26-06:00",
@@ -13269,8 +13319,48 @@
    "reason_count": 1,
    "sport": "girls-basketball",
    "team": "Jackson Academy"
+  },
+  "11/28/2026|boys-basketball|bprice|desotocentral|03383a7d-5bea-4748-990d-b854c47d42d4": {
+   "fingerprint": "a687d4a117ec6214",
+   "first_reported": "2026-12-01T06:47:11-06:00",
+   "game_date": "11/28/2026",
+   "last_reported": "2026-12-01T06:47:11-06:00",
+   "player": "B. Price",
+   "reason_count": 1,
+   "sport": "boys-basketball",
+   "team": "DeSoto Central"
+  },
+  "11/28/2026|girls-basketball|bprice|desotocentral|03383a7d-5bea-4748-990d-b854c47d42d4": {
+   "fingerprint": "a687d4a117ec6214",
+   "first_reported": "2026-12-01T06:47:11-06:00",
+   "game_date": "11/28/2026",
+   "last_reported": "2026-12-01T06:47:11-06:00",
+   "player": "B. Price",
+   "reason_count": 1,
+   "sport": "girls-basketball",
+   "team": "DeSoto Central"
+  },
+  "11/30/2026|boys-basketball|bstephens|enterprise|b1960dbe-87cd-454b-beb4-5a84f5d64e3c": {
+   "fingerprint": "7a65e21dd0e99ce8",
+   "first_reported": "2026-12-01T06:47:11-06:00",
+   "game_date": "11/30/2026",
+   "last_reported": "2026-12-01T06:47:11-06:00",
+   "player": "B. Stephens",
+   "reason_count": 1,
+   "sport": "boys-basketball",
+   "team": "Enterprise"
+  },
+  "11/30/2026|girls-basketball|bstephens|enterprise|b1960dbe-87cd-454b-beb4-5a84f5d64e3c": {
+   "fingerprint": "7a65e21dd0e99ce8",
+   "first_reported": "2026-12-01T06:47:11-06:00",
+   "game_date": "11/30/2026",
+   "last_reported": "2026-12-01T06:47:11-06:00",
+   "player": "B. Stephens",
+   "reason_count": 1,
+   "sport": "girls-basketball",
+   "team": "Enterprise"
   }
  },
- "updated": "2026-11-30T06:34:48-06:00",
+ "updated": "2026-12-01T06:47:11-06:00",
  "version": 1
 }
