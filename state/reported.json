@@ -13320,6 +13320,16 @@
    "sport": "girls-basketball",
    "team": "Jackson Academy"
   },
+  "11/28/2026|boys-basketball|bnelson|newton|387c8ecf-ba58-4ffc-839b-1d73f58fc63b": {
+   "fingerprint": "e4ecccc78c29b0b7",
+   "first_reported": "2026-12-02T07:06:57-06:00",
+   "game_date": "11/28/2026",
+   "last_reported": "2026-12-02T07:06:57-06:00",
+   "player": "B. Nelson",
+   "reason_count": 2,
+   "sport": "boys-basketball",
+   "team": "Newton"
+  },
   "11/28/2026|boys-basketball|bprice|desotocentral|03383a7d-5bea-4748-990d-b854c47d42d4": {
    "fingerprint": "a687d4a117ec6214",
    "first_reported": "2026-12-01T06:47:11-06:00",
@@ -13329,6 +13339,16 @@
    "reason_count": 1,
    "sport": "boys-basketball",
    "team": "DeSoto Central"
+  },
+  "11/28/2026|girls-basketball|bnelson|newton|387c8ecf-ba58-4ffc-839b-1d73f58fc63b": {
+   "fingerprint": "e4ecccc78c29b0b7",
+   "first_reported": "2026-12-02T07:06:57-06:00",
+   "game_date": "11/28/2026",
+   "last_reported": "2026-12-02T07:06:57-06:00",
+   "player": "B. Nelson",
+   "reason_count": 2,
+   "sport": "girls-basketball",
+   "team": "Newton"
   },
   "11/28/2026|girls-basketball|bprice|desotocentral|03383a7d-5bea-4748-990d-b854c47d42d4": {
    "fingerprint": "a687d4a117ec6214",
@@ -13350,6 +13370,16 @@
    "sport": "boys-basketball",
    "team": "Enterprise"
   },
+  "11/30/2026|boys-basketball|laustin|woodlawnprep|17cc776c-3cf4-4f2e-a215-cf59a3b6ca66": {
+   "fingerprint": "9aabf6b1581affd1",
+   "first_reported": "2026-12-02T07:06:57-06:00",
+   "game_date": "11/30/2026",
+   "last_reported": "2026-12-02T07:06:57-06:00",
+   "player": "L. Austin",
+   "reason_count": 2,
+   "sport": "boys-basketball",
+   "team": "Woodlawn Prep"
+  },
   "11/30/2026|girls-basketball|bstephens|enterprise|b1960dbe-87cd-454b-beb4-5a84f5d64e3c": {
    "fingerprint": "7a65e21dd0e99ce8",
    "first_reported": "2026-12-01T06:47:11-06:00",
@@ -13359,8 +13389,98 @@
    "reason_count": 1,
    "sport": "girls-basketball",
    "team": "Enterprise"
+  },
+  "11/30/2026|girls-basketball|laustin|woodlawnprep|17cc776c-3cf4-4f2e-a215-cf59a3b6ca66": {
+   "fingerprint": "9aabf6b1581affd1",
+   "first_reported": "2026-12-02T07:06:57-06:00",
+   "game_date": "11/30/2026",
+   "last_reported": "2026-12-02T07:06:57-06:00",
+   "player": "L. Austin",
+   "reason_count": 2,
+   "sport": "girls-basketball",
+   "team": "Woodlawn Prep"
+  },
+  "12/01/2026|boys-basketball|kmosley|clarkdale|cfe317f8-1f24-4c98-8df9-844b71694440": {
+   "fingerprint": "67db313e9cce5bc3",
+   "first_reported": "2026-12-02T07:06:57-06:00",
+   "game_date": "12/01/2026",
+   "last_reported": "2026-12-02T07:06:57-06:00",
+   "player": "K. Mosley",
+   "reason_count": 5,
+   "sport": "boys-basketball",
+   "team": "Clarkdale"
+  },
+  "12/01/2026|boys-basketball|tmaxwell|rosafort|f3e13fc8-e330-4278-a068-fb63048366b6": {
+   "fingerprint": "72eb8e00a9027e6d",
+   "first_reported": "2026-12-02T07:06:57-06:00",
+   "game_date": "12/01/2026",
+   "last_reported": "2026-12-02T07:06:57-06:00",
+   "player": "T. Maxwell",
+   "reason_count": 1,
+   "sport": "boys-basketball",
+   "team": "Rosa Fort"
+  },
+  "12/01/2026|boys-soccer|eboyette|sacredheart|582b5354-d0af-4894-9b5a-7e8c9a4697c9": {
+   "fingerprint": "d5c8a2073be2caa4",
+   "first_reported": "2026-12-02T07:06:57-06:00",
+   "game_date": "12/01/2026",
+   "last_reported": "2026-12-02T07:06:57-06:00",
+   "player": "E. Boyette",
+   "reason_count": 1,
+   "sport": "boys-soccer",
+   "team": "Sacred Heart"
+  },
+  "12/01/2026|boys-soccer|tmccain|jacksonprep|9a1a6e8d-4345-4028-9859-f4d033fed8e1": {
+   "fingerprint": "c6a2e4f51eee1080",
+   "first_reported": "2026-12-02T07:06:57-06:00",
+   "game_date": "12/01/2026",
+   "last_reported": "2026-12-02T07:06:57-06:00",
+   "player": "T. McCain",
+   "reason_count": 1,
+   "sport": "boys-soccer",
+   "team": "Jackson Prep"
+  },
+  "12/01/2026|girls-basketball|kmosley|clarkdale|cfe317f8-1f24-4c98-8df9-844b71694440": {
+   "fingerprint": "67db313e9cce5bc3",
+   "first_reported": "2026-12-02T07:06:57-06:00",
+   "game_date": "12/01/2026",
+   "last_reported": "2026-12-02T07:06:57-06:00",
+   "player": "K. Mosley",
+   "reason_count": 5,
+   "sport": "girls-basketball",
+   "team": "Clarkdale"
+  },
+  "12/01/2026|girls-basketball|tmaxwell|rosafort|f3e13fc8-e330-4278-a068-fb63048366b6": {
+   "fingerprint": "72eb8e00a9027e6d",
+   "first_reported": "2026-12-02T07:06:57-06:00",
+   "game_date": "12/01/2026",
+   "last_reported": "2026-12-02T07:06:57-06:00",
+   "player": "T. Maxwell",
+   "reason_count": 1,
+   "sport": "girls-basketball",
+   "team": "Rosa Fort"
+  },
+  "12/01/2026|girls-soccer|eboyette|sacredheart|582b5354-d0af-4894-9b5a-7e8c9a4697c9": {
+   "fingerprint": "d5c8a2073be2caa4",
+   "first_reported": "2026-12-02T07:06:57-06:00",
+   "game_date": "12/01/2026",
+   "last_reported": "2026-12-02T07:06:57-06:00",
+   "player": "E. Boyette",
+   "reason_count": 1,
+   "sport": "girls-soccer",
+   "team": "Sacred Heart"
+  },
+  "12/01/2026|girls-soccer|tmccain|jacksonprep|9a1a6e8d-4345-4028-9859-f4d033fed8e1": {
+   "fingerprint": "c6a2e4f51eee1080",
+   "first_reported": "2026-12-02T07:06:57-06:00",
+   "game_date": "12/01/2026",
+   "last_reported": "2026-12-02T07:06:57-06:00",
+   "player": "T. McCain",
+   "reason_count": 1,
+   "sport": "girls-soccer",
+   "team": "Jackson Prep"
   }
  },
- "updated": "2026-12-01T06:47:11-06:00",
+ "updated": "2026-12-02T07:06:57-06:00",
  "version": 1
 }
