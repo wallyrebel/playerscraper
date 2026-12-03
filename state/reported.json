@@ -13380,6 +13380,16 @@
    "sport": "boys-basketball",
    "team": "Woodlawn Prep"
   },
+  "11/30/2026|boys-basketball|lbradley|georgecounty|d1f5c43f-8653-43f2-b67f-47f657eb6607": {
+   "fingerprint": "ac2269f9b600a56f",
+   "first_reported": "2026-12-03T07:22:37-06:00",
+   "game_date": "11/30/2026",
+   "last_reported": "2026-12-03T07:22:37-06:00",
+   "player": "L. Bradley",
+   "reason_count": 2,
+   "sport": "boys-basketball",
+   "team": "George County"
+  },
   "11/30/2026|girls-basketball|bstephens|enterprise|b1960dbe-87cd-454b-beb4-5a84f5d64e3c": {
    "fingerprint": "7a65e21dd0e99ce8",
    "first_reported": "2026-12-01T06:47:11-06:00",
@@ -13399,6 +13409,36 @@
    "reason_count": 2,
    "sport": "girls-basketball",
    "team": "Woodlawn Prep"
+  },
+  "11/30/2026|girls-basketball|lbradley|georgecounty|d1f5c43f-8653-43f2-b67f-47f657eb6607": {
+   "fingerprint": "ac2269f9b600a56f",
+   "first_reported": "2026-12-03T07:22:37-06:00",
+   "game_date": "11/30/2026",
+   "last_reported": "2026-12-03T07:22:37-06:00",
+   "player": "L. Bradley",
+   "reason_count": 2,
+   "sport": "girls-basketball",
+   "team": "George County"
+  },
+  "12/01/2026|boys-basketball|cexpose|columbia|366e56bc-1168-4704-931c-6133ada654d6": {
+   "fingerprint": "4aba233025787a6b",
+   "first_reported": "2026-12-03T07:22:37-06:00",
+   "game_date": "12/01/2026",
+   "last_reported": "2026-12-03T07:22:37-06:00",
+   "player": "C. Expose",
+   "reason_count": 1,
+   "sport": "boys-basketball",
+   "team": "Columbia"
+  },
+  "12/01/2026|boys-basketball|clowery|wayneacademy|ff88aa64-b928-4130-8c27-2f5104954708": {
+   "fingerprint": "e7e0bea1ada30d3d",
+   "first_reported": "2026-12-03T07:22:37-06:00",
+   "game_date": "12/01/2026",
+   "last_reported": "2026-12-03T07:22:37-06:00",
+   "player": "C. Lowery",
+   "reason_count": 1,
+   "sport": "boys-basketball",
+   "team": "Wayne Academy"
   },
   "12/01/2026|boys-basketball|kmosley|clarkdale|cfe317f8-1f24-4c98-8df9-844b71694440": {
    "fingerprint": "67db313e9cce5bc3",
@@ -13420,6 +13460,26 @@
    "sport": "boys-basketball",
    "team": "Rosa Fort"
   },
+  "12/01/2026|boys-soccer|blayton|westlincoln|ff636e42-cdd2-45f5-96ca-959a1c1c80fe": {
+   "fingerprint": "c6a2e4f51eee1080",
+   "first_reported": "2026-12-03T07:22:37-06:00",
+   "game_date": "12/01/2026",
+   "last_reported": "2026-12-03T07:22:37-06:00",
+   "player": "B. Layton",
+   "reason_count": 1,
+   "sport": "boys-soccer",
+   "team": "West Lincoln"
+  },
+  "12/01/2026|boys-soccer|cwoods|brandon|8c583a0c-1c9a-431d-984f-e45900a67962": {
+   "fingerprint": "c6a2e4f51eee1080",
+   "first_reported": "2026-12-03T07:22:37-06:00",
+   "game_date": "12/01/2026",
+   "last_reported": "2026-12-03T07:22:37-06:00",
+   "player": "C. WOODS",
+   "reason_count": 1,
+   "sport": "boys-soccer",
+   "team": "Brandon"
+  },
   "12/01/2026|boys-soccer|eboyette|sacredheart|582b5354-d0af-4894-9b5a-7e8c9a4697c9": {
    "fingerprint": "d5c8a2073be2caa4",
    "first_reported": "2026-12-02T07:06:57-06:00",
@@ -13430,6 +13490,16 @@
    "sport": "boys-soccer",
    "team": "Sacred Heart"
   },
+  "12/01/2026|boys-soccer|obacapolanco|ridgeland|ac455567-5467-4817-9ec7-aaaddbedba0b": {
+   "fingerprint": "b34ee43f96e43ca3",
+   "first_reported": "2026-12-03T07:22:37-06:00",
+   "game_date": "12/01/2026",
+   "last_reported": "2026-12-03T07:22:37-06:00",
+   "player": "O. Baca Polanco",
+   "reason_count": 1,
+   "sport": "boys-soccer",
+   "team": "Ridgeland"
+  },
   "12/01/2026|boys-soccer|tmccain|jacksonprep|9a1a6e8d-4345-4028-9859-f4d033fed8e1": {
    "fingerprint": "c6a2e4f51eee1080",
    "first_reported": "2026-12-02T07:06:57-06:00",
@@ -13439,6 +13509,26 @@
    "reason_count": 1,
    "sport": "boys-soccer",
    "team": "Jackson Prep"
+  },
+  "12/01/2026|girls-basketball|cexpose|columbia|366e56bc-1168-4704-931c-6133ada654d6": {
+   "fingerprint": "4aba233025787a6b",
+   "first_reported": "2026-12-03T07:22:37-06:00",
+   "game_date": "12/01/2026",
+   "last_reported": "2026-12-03T07:22:37-06:00",
+   "player": "C. Expose",
+   "reason_count": 1,
+   "sport": "girls-basketball",
+   "team": "Columbia"
+  },
+  "12/01/2026|girls-basketball|clowery|wayneacademy|ff88aa64-b928-4130-8c27-2f5104954708": {
+   "fingerprint": "e7e0bea1ada30d3d",
+   "first_reported": "2026-12-03T07:22:37-06:00",
+   "game_date": "12/01/2026",
+   "last_reported": "2026-12-03T07:22:37-06:00",
+   "player": "C. Lowery",
+   "reason_count": 1,
+   "sport": "girls-basketball",
+   "team": "Wayne Academy"
   },
   "12/01/2026|girls-basketball|kmosley|clarkdale|cfe317f8-1f24-4c98-8df9-844b71694440": {
    "fingerprint": "67db313e9cce5bc3",
@@ -13460,6 +13550,26 @@
    "sport": "girls-basketball",
    "team": "Rosa Fort"
   },
+  "12/01/2026|girls-soccer|blayton|westlincoln|ff636e42-cdd2-45f5-96ca-959a1c1c80fe": {
+   "fingerprint": "c6a2e4f51eee1080",
+   "first_reported": "2026-12-03T07:22:37-06:00",
+   "game_date": "12/01/2026",
+   "last_reported": "2026-12-03T07:22:37-06:00",
+   "player": "B. Layton",
+   "reason_count": 1,
+   "sport": "girls-soccer",
+   "team": "West Lincoln"
+  },
+  "12/01/2026|girls-soccer|cwoods|brandon|8c583a0c-1c9a-431d-984f-e45900a67962": {
+   "fingerprint": "c6a2e4f51eee1080",
+   "first_reported": "2026-12-03T07:22:37-06:00",
+   "game_date": "12/01/2026",
+   "last_reported": "2026-12-03T07:22:37-06:00",
+   "player": "C. WOODS",
+   "reason_count": 1,
+   "sport": "girls-soccer",
+   "team": "Brandon"
+  },
   "12/01/2026|girls-soccer|eboyette|sacredheart|582b5354-d0af-4894-9b5a-7e8c9a4697c9": {
    "fingerprint": "d5c8a2073be2caa4",
    "first_reported": "2026-12-02T07:06:57-06:00",
@@ -13469,6 +13579,16 @@
    "reason_count": 1,
    "sport": "girls-soccer",
    "team": "Sacred Heart"
+  },
+  "12/01/2026|girls-soccer|obacapolanco|ridgeland|ac455567-5467-4817-9ec7-aaaddbedba0b": {
+   "fingerprint": "b34ee43f96e43ca3",
+   "first_reported": "2026-12-03T07:22:37-06:00",
+   "game_date": "12/01/2026",
+   "last_reported": "2026-12-03T07:22:37-06:00",
+   "player": "O. Baca Polanco",
+   "reason_count": 1,
+   "sport": "girls-soccer",
+   "team": "Ridgeland"
   },
   "12/01/2026|girls-soccer|tmccain|jacksonprep|9a1a6e8d-4345-4028-9859-f4d033fed8e1": {
    "fingerprint": "c6a2e4f51eee1080",
@@ -13481,6 +13601,6 @@
    "team": "Jackson Prep"
   }
  },
- "updated": "2026-12-02T07:06:57-06:00",
+ "updated": "2026-12-03T07:22:38-06:00",
  "version": 1
 }
