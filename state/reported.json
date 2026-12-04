@@ -13420,6 +13420,16 @@
    "sport": "girls-basketball",
    "team": "George County"
   },
+  "12/01/2026|boys-basketball|bfairley|georgecounty|8e1912f1-23c9-4e51-b2b6-7ae36b6d2cbd": {
+   "fingerprint": "4aba233025787a6b",
+   "first_reported": "2026-12-04T07:28:06-06:00",
+   "game_date": "12/01/2026",
+   "last_reported": "2026-12-04T07:28:06-06:00",
+   "player": "B. Fairley",
+   "reason_count": 1,
+   "sport": "boys-basketball",
+   "team": "George County"
+  },
   "12/01/2026|boys-basketball|cexpose|columbia|366e56bc-1168-4704-931c-6133ada654d6": {
    "fingerprint": "4aba233025787a6b",
    "first_reported": "2026-12-03T07:22:37-06:00",
@@ -13440,6 +13450,56 @@
    "sport": "boys-basketball",
    "team": "Wayne Academy"
   },
+  "12/01/2026|boys-basketball|cwade|hillcrestchristian|5ff804ae-21b3-4736-8d4a-675f8f4b64d3": {
+   "fingerprint": "7a65e21dd0e99ce8",
+   "first_reported": "2026-12-04T07:28:06-06:00",
+   "game_date": "12/01/2026",
+   "last_reported": "2026-12-04T07:28:06-06:00",
+   "player": "C. Wade",
+   "reason_count": 1,
+   "sport": "boys-basketball",
+   "team": "Hillcrest Christian"
+  },
+  "12/01/2026|boys-basketball|dharris|palmer|1fe31575-f399-4d7c-8146-b6638d51a60f": {
+   "fingerprint": "4aba233025787a6b",
+   "first_reported": "2026-12-04T07:28:06-06:00",
+   "game_date": "12/01/2026",
+   "last_reported": "2026-12-04T07:28:06-06:00",
+   "player": "D. Harris",
+   "reason_count": 1,
+   "sport": "boys-basketball",
+   "team": "Palmer"
+  },
+  "12/01/2026|boys-basketball|dross|southaven|8b437912-a4de-498f-8cbf-dcd58965fec5": {
+   "fingerprint": "cca0422ce0f31f6c",
+   "first_reported": "2026-12-04T07:28:06-06:00",
+   "game_date": "12/01/2026",
+   "last_reported": "2026-12-04T07:28:06-06:00",
+   "player": "D. Ross",
+   "reason_count": 1,
+   "sport": "boys-basketball",
+   "team": "Southaven"
+  },
+  "12/01/2026|boys-basketball|jgraves|greenecounty|0b1315da-7a1f-4d5a-9d1f-34b195271981": {
+   "fingerprint": "aa3e230910a8d4f2",
+   "first_reported": "2026-12-04T07:28:06-06:00",
+   "game_date": "12/01/2026",
+   "last_reported": "2026-12-04T07:28:06-06:00",
+   "player": "J. Graves",
+   "reason_count": 1,
+   "sport": "boys-basketball",
+   "team": "Greene County"
+  },
+  "12/01/2026|boys-basketball|khiggenbottom|independence|fb66d491-e291-4904-a085-9132b0bf838d": {
+   "fingerprint": "7a65e21dd0e99ce8",
+   "first_reported": "2026-12-04T07:28:06-06:00",
+   "game_date": "12/01/2026",
+   "last_reported": "2026-12-04T07:28:06-06:00",
+   "player": "K. Higgenbottom",
+   "reason_count": 1,
+   "sport": "boys-basketball",
+   "team": "Independence"
+  },
   "12/01/2026|boys-basketball|kmosley|clarkdale|cfe317f8-1f24-4c98-8df9-844b71694440": {
    "fingerprint": "67db313e9cce5bc3",
    "first_reported": "2026-12-02T07:06:57-06:00",
@@ -13449,6 +13509,16 @@
    "reason_count": 5,
    "sport": "boys-basketball",
    "team": "Clarkdale"
+  },
+  "12/01/2026|boys-basketball|lbradley|georgecounty|8e1912f1-23c9-4e51-b2b6-7ae36b6d2cbd": {
+   "fingerprint": "4aba233025787a6b",
+   "first_reported": "2026-12-04T07:28:06-06:00",
+   "game_date": "12/01/2026",
+   "last_reported": "2026-12-04T07:28:06-06:00",
+   "player": "L. Bradley",
+   "reason_count": 1,
+   "sport": "boys-basketball",
+   "team": "George County"
   },
   "12/01/2026|boys-basketball|tmaxwell|rosafort|f3e13fc8-e330-4278-a068-fb63048366b6": {
    "fingerprint": "72eb8e00a9027e6d",
@@ -13510,6 +13580,16 @@
    "sport": "boys-soccer",
    "team": "Jackson Prep"
   },
+  "12/01/2026|girls-basketball|bfairley|georgecounty|8e1912f1-23c9-4e51-b2b6-7ae36b6d2cbd": {
+   "fingerprint": "4aba233025787a6b",
+   "first_reported": "2026-12-04T07:28:06-06:00",
+   "game_date": "12/01/2026",
+   "last_reported": "2026-12-04T07:28:06-06:00",
+   "player": "B. Fairley",
+   "reason_count": 1,
+   "sport": "girls-basketball",
+   "team": "George County"
+  },
   "12/01/2026|girls-basketball|cexpose|columbia|366e56bc-1168-4704-931c-6133ada654d6": {
    "fingerprint": "4aba233025787a6b",
    "first_reported": "2026-12-03T07:22:37-06:00",
@@ -13530,6 +13610,56 @@
    "sport": "girls-basketball",
    "team": "Wayne Academy"
   },
+  "12/01/2026|girls-basketball|cwade|hillcrestchristian|5ff804ae-21b3-4736-8d4a-675f8f4b64d3": {
+   "fingerprint": "7a65e21dd0e99ce8",
+   "first_reported": "2026-12-04T07:28:06-06:00",
+   "game_date": "12/01/2026",
+   "last_reported": "2026-12-04T07:28:06-06:00",
+   "player": "C. Wade",
+   "reason_count": 1,
+   "sport": "girls-basketball",
+   "team": "Hillcrest Christian"
+  },
+  "12/01/2026|girls-basketball|dharris|palmer|1fe31575-f399-4d7c-8146-b6638d51a60f": {
+   "fingerprint": "4aba233025787a6b",
+   "first_reported": "2026-12-04T07:28:06-06:00",
+   "game_date": "12/01/2026",
+   "last_reported": "2026-12-04T07:28:06-06:00",
+   "player": "D. Harris",
+   "reason_count": 1,
+   "sport": "girls-basketball",
+   "team": "Palmer"
+  },
+  "12/01/2026|girls-basketball|dross|southaven|8b437912-a4de-498f-8cbf-dcd58965fec5": {
+   "fingerprint": "cca0422ce0f31f6c",
+   "first_reported": "2026-12-04T07:28:06-06:00",
+   "game_date": "12/01/2026",
+   "last_reported": "2026-12-04T07:28:06-06:00",
+   "player": "D. Ross",
+   "reason_count": 1,
+   "sport": "girls-basketball",
+   "team": "Southaven"
+  },
+  "12/01/2026|girls-basketball|jgraves|greenecounty|0b1315da-7a1f-4d5a-9d1f-34b195271981": {
+   "fingerprint": "aa3e230910a8d4f2",
+   "first_reported": "2026-12-04T07:28:06-06:00",
+   "game_date": "12/01/2026",
+   "last_reported": "2026-12-04T07:28:06-06:00",
+   "player": "J. Graves",
+   "reason_count": 1,
+   "sport": "girls-basketball",
+   "team": "Greene County"
+  },
+  "12/01/2026|girls-basketball|khiggenbottom|independence|fb66d491-e291-4904-a085-9132b0bf838d": {
+   "fingerprint": "7a65e21dd0e99ce8",
+   "first_reported": "2026-12-04T07:28:06-06:00",
+   "game_date": "12/01/2026",
+   "last_reported": "2026-12-04T07:28:06-06:00",
+   "player": "K. Higgenbottom",
+   "reason_count": 1,
+   "sport": "girls-basketball",
+   "team": "Independence"
+  },
   "12/01/2026|girls-basketball|kmosley|clarkdale|cfe317f8-1f24-4c98-8df9-844b71694440": {
    "fingerprint": "67db313e9cce5bc3",
    "first_reported": "2026-12-02T07:06:57-06:00",
@@ -13539,6 +13669,16 @@
    "reason_count": 5,
    "sport": "girls-basketball",
    "team": "Clarkdale"
+  },
+  "12/01/2026|girls-basketball|lbradley|georgecounty|8e1912f1-23c9-4e51-b2b6-7ae36b6d2cbd": {
+   "fingerprint": "4aba233025787a6b",
+   "first_reported": "2026-12-04T07:28:06-06:00",
+   "game_date": "12/01/2026",
+   "last_reported": "2026-12-04T07:28:06-06:00",
+   "player": "L. Bradley",
+   "reason_count": 1,
+   "sport": "girls-basketball",
+   "team": "George County"
   },
   "12/01/2026|girls-basketball|tmaxwell|rosafort|f3e13fc8-e330-4278-a068-fb63048366b6": {
    "fingerprint": "72eb8e00a9027e6d",
@@ -13599,8 +13739,68 @@
    "reason_count": 1,
    "sport": "girls-soccer",
    "team": "Jackson Prep"
+  },
+  "12/02/2026|boys-soccer|aluccasen|heritageacademy|c1473632-8c9e-401c-a6d2-318767d45a14": {
+   "fingerprint": "c6a2e4f51eee1080",
+   "first_reported": "2026-12-04T07:28:06-06:00",
+   "game_date": "12/02/2026",
+   "last_reported": "2026-12-04T07:28:06-06:00",
+   "player": "A. Luccasen",
+   "reason_count": 1,
+   "sport": "boys-soccer",
+   "team": "Heritage Academy"
+  },
+  "12/02/2026|boys-soccer|bharris|lamar|abf19690-2ffe-45f5-82d5-d34c272a9c41": {
+   "fingerprint": "c6a2e4f51eee1080",
+   "first_reported": "2026-12-04T07:28:06-06:00",
+   "game_date": "12/02/2026",
+   "last_reported": "2026-12-04T07:28:06-06:00",
+   "player": "B. Harris",
+   "reason_count": 1,
+   "sport": "boys-soccer",
+   "team": "Lamar"
+  },
+  "12/02/2026|girls-soccer|aluccasen|heritageacademy|c1473632-8c9e-401c-a6d2-318767d45a14": {
+   "fingerprint": "c6a2e4f51eee1080",
+   "first_reported": "2026-12-04T07:28:06-06:00",
+   "game_date": "12/02/2026",
+   "last_reported": "2026-12-04T07:28:06-06:00",
+   "player": "A. Luccasen",
+   "reason_count": 1,
+   "sport": "girls-soccer",
+   "team": "Heritage Academy"
+  },
+  "12/02/2026|girls-soccer|bharris|lamar|abf19690-2ffe-45f5-82d5-d34c272a9c41": {
+   "fingerprint": "c6a2e4f51eee1080",
+   "first_reported": "2026-12-04T07:28:06-06:00",
+   "game_date": "12/02/2026",
+   "last_reported": "2026-12-04T07:28:06-06:00",
+   "player": "B. Harris",
+   "reason_count": 1,
+   "sport": "girls-soccer",
+   "team": "Lamar"
+  },
+  "12/03/2026|boys-basketball|iwallace|choctawcentral|0c33205c-5376-41c6-b4da-4eca81e20f5d": {
+   "fingerprint": "0e38a869094328c9",
+   "first_reported": "2026-12-04T07:28:06-06:00",
+   "game_date": "12/03/2026",
+   "last_reported": "2026-12-04T07:28:06-06:00",
+   "player": "I. Wallace",
+   "reason_count": 1,
+   "sport": "boys-basketball",
+   "team": "Choctaw Central"
+  },
+  "12/03/2026|girls-basketball|iwallace|choctawcentral|0c33205c-5376-41c6-b4da-4eca81e20f5d": {
+   "fingerprint": "0e38a869094328c9",
+   "first_reported": "2026-12-04T07:28:06-06:00",
+   "game_date": "12/03/2026",
+   "last_reported": "2026-12-04T07:28:06-06:00",
+   "player": "I. Wallace",
+   "reason_count": 1,
+   "sport": "girls-basketball",
+   "team": "Choctaw Central"
   }
  },
- "updated": "2026-12-03T07:22:38-06:00",
+ "updated": "2026-12-04T07:28:06-06:00",
  "version": 1
 }
