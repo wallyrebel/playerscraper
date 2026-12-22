@@ -52,7 +52,9 @@ permissions:
 jobs:
   scrape:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    # Boys and girls slates are separate scans; busy December runs already took
+    # 77 minutes, and a run that times out sends no email at all.
+    timeout-minutes: 180
 
     steps:
       - name: Checkout
