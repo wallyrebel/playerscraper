@@ -312,9 +312,8 @@ mail credentials or network: `python -m unittest discover -s tests -v`.
 MaxPreps refused every request with HTTP 406 on October 27, 2026 and has
 answered every request from the scheduled job with HTTP 403 since December 5.
 Its terms of use prohibit robots and scrapers without permission, so this is
-MaxPreps' decision and the scraper does not try to get around it: no proxies,
-disguised identity or alternate route. After three refusals in a row the run
-stops asking, marks the remaining scans failed, and the email subject says
+MaxPreps' decision and the scraper does not try to get around it. After three
+refusals in a row the run stops asking, marks the remaining scans failed, and the email subject says
 `MaxPreps Refused Access`. Collection resumes when MaxPreps allows access
 (contact: legal@playonsports.com or support.maxpreps.com).
 
