@@ -50,6 +50,14 @@ LEDGER_RETENTION_DAYS = 120
 
 DEFAULT_LOOKBACK_DAYS = 4
 
+# After this many refusals (HTTP 401/403/406) in a row the site is refusing the
+# scraper, not one page. Stop asking instead of requesting every remaining page.
+MAX_CONSECUTIVE_REFUSALS = 3
+
+# Slugs MaxPreps uses for both a boys and a girls sport. The bare path is the
+# boys board; the girls board lives under an extra /girls/ path segment.
+SHARED_GENDER_SLUGS = frozenset({"basketball", "soccer", "lacrosse"})
+
 
 # ---------------------------------------------------------------------------
 # Sport configuration
@@ -65,13 +73,29 @@ class SportConfig:
     rules: str  # which evaluator family to apply
     season_months: Tuple[int, ...]  # months the sport can plausibly be played
 
+    @property
+    def gender_path(self) -> str:
+        return "girls" if self.gender == "girls" and self.slug in SHARED_GENDER_SLUGS else ""
+
     def scoreboard_url(self, date_value: str) -> str:
+        # Gender is a path segment. MaxPreps silently drops a ?gender= query
+        # parameter and serves the boys board, which is how every "girls"
+        # basketball and soccer report used to be a copy of the boys one.
+        #
         # The date slashes must stay literal. MaxPreps answers 406 to a
         # percent-encoded ?date=8%2F28%2F2026.
-        query = f"date={date_value}"
-        if self.gender:
-            query += f"&gender={self.gender}"
-        return f"{BASE_URL}/{STATE}/{self.slug}/scores/?{query}"
+        segment = f"{self.gender_path}/" if self.gender_path else ""
+        return f"{BASE_URL}/{STATE}/{self.slug}/{segment}scores/?date={date_value}"
+
+    def owns_url(self, url: str) -> bool:
+        """True when a contest URL belongs to this sport and this gender."""
+        match = GAME_URL_RE.match(url)
+        if not match or match.group("sport").lower() != self.slug:
+            return False
+        segment = (match.group("gender") or "").lower()
+        if self.gender_path:
+            return segment == self.gender_path
+        return segment in ("", self.gender)
 
 
 # Season months are deliberately generous (they include preseason and
@@ -243,6 +267,10 @@ class SportDateResult:
     metrics: Dict[str, int] = field(default_factory=dict)
     error: Optional[str] = None
     scoreboard_ok: bool = False
+    # Consecutive access refusals this scan ended on; 0 once anything loads.
+    refusals: int = 0
+    # Date MaxPreps showed instead of the requested one, when it had no games.
+    served_date: Optional[date_cls] = None
 
     @property
     def coverage(self) -> str:
@@ -506,7 +534,9 @@ class Ledger:
 # softball, but a "match" for volleyball, soccer and lacrosse. Matching only
 # /game/ made every match-based sport silently return zero contests.
 GAME_URL_RE = re.compile(
-    r"https://www\.maxpreps\.com/(?P<scope>[a-z\-]+)/(?P<sport>[a-z0-9\-]+)/(?:game|match)/"
+    r"https://www\.maxpreps\.com/(?P<scope>[a-z\-]+)/(?P<sport>[a-z0-9\-]+)/"
+    # Girls basketball, soccer and lacrosse carry an extra /girls/ segment.
+    r"(?:(?P<gender>girls|boys)/)?(?:game|match)/"
     # The trailing slash is optional so this also matches canonical_url() output,
     # which strips it.
     r"(?P<slug>[a-z0-9\-]+)/(?P<month>\d{1,2})-(?P<day>\d{1,2})-(?P<year>\d{4})/?"
@@ -552,10 +582,8 @@ class SourceAccessError(RuntimeError):
 def fetch_scoreboard(page: Page, url: str, attempts: int = 3) -> str:
     """Load a scoreboard through the browser.
 
-    Plain HTTP works for an unfiltered scoreboard but MaxPreps answers 406 to
-    any request carrying a ?gender= parameter unless it comes from a real
-    browser, and boys/girls share a slug, so the parameter is not optional.
-    Reusing the Playwright context also keeps one consistent session.
+    Reusing the Playwright context keeps one consistent session with the game
+    pages, which need a browser to switch between the two teams' stats.
     """
     last_exc: Optional[Exception] = None
     for attempt in range(1, attempts + 1):
@@ -586,7 +614,27 @@ def fetch_scoreboard(page: Page, url: str, attempts: int = 3) -> str:
     raise RuntimeError(f"Could not fetch scoreboard {url}: {last_exc}") from last_exc
 
 
-def discover_games(html: str, target: date_cls) -> Tuple[List[str], Dict[str, int]]:
+SERVED_DATE_RE = re.compile(r"<title[^>]*>[^<]*?(\d{1,2}/\d{1,2}/\d{4})[^<]*</title>", re.IGNORECASE)
+LIVE_TITLE_RE = re.compile(r"<title[^>]*>[^<]*Live Scoreboard[^<]*</title>", re.IGNORECASE)
+
+
+def scoreboard_served_date(html: str) -> Optional[date_cls]:
+    """The day MaxPreps says a scoreboard is showing, or None if unstated.
+
+    Asked for a day without games, MaxPreps shows a different game day and says
+    so in the title: '... Football Scores | 12/5/2026 Results' for 12/1/2026.
+    The board for today is titled 'Live Scoreboard' instead of carrying a date.
+    """
+    match = SERVED_DATE_RE.search(html)
+    if match:
+        try:
+            return parse_mdy(match.group(1))
+        except ValueError:
+            return None
+    return today_central() if LIVE_TITLE_RE.search(html) else None
+
+
+def discover_games(html: str, target: date_cls, config: SportConfig) -> Tuple[List[str], Dict[str, int]]:
     """Extract MS game URLs for exactly `target` from a scoreboard page.
 
     Both filters matter. The scoreboard lists out-of-state games, and for
@@ -594,7 +642,7 @@ def discover_games(html: str, target: date_cls) -> Tuple[List[str], Dict[str, in
     serves the next season's schedule instead -- so the date encoded in each
     game URL is the only trustworthy source of truth.
     """
-    metrics = {"links_seen": 0, "wrong_date": 0, "non_ms": 0}
+    metrics = {"links_seen": 0, "wrong_sport": 0, "wrong_date": 0, "non_ms": 0}
     keep: Dict[str, str] = {}
     seen: Set[str] = set()
     for match in GAME_URL_RE.finditer(html):
@@ -603,6 +651,10 @@ def discover_games(html: str, target: date_cls) -> Tuple[List[str], Dict[str, in
             continue
         seen.add(raw_url)
         metrics["links_seen"] += 1
+        # Never file one sport's games under another, whatever page came back.
+        if not config.owns_url(raw_url):
+            metrics["wrong_sport"] += 1
+            continue
         if game_url_date(raw_url) != target:
             metrics["wrong_date"] += 1
             continue
@@ -1534,6 +1586,7 @@ def new_metrics() -> Dict[str, int]:
         "games_failed": 0,
         "games_capped": 0,
         "links_seen": 0,
+        "wrong_sport": 0,
         "wrong_date": 0,
         "non_ms_url": 0,
         "games_no_stats": 0,
@@ -1542,6 +1595,34 @@ def new_metrics() -> Dict[str, int]:
         "players_parsed": 0,
         "players_qualified": 0,
     }
+
+
+OTHER_DATES_ERROR = "Scoreboard returned only other dates; requested-date coverage is unknown"
+
+
+def confirm_empty_dates(results: Sequence[SportDateResult]) -> None:
+    """Clear the error on scans where MaxPreps simply had no games that day.
+
+    A scoreboard titled with another date means "no games on the day you asked
+    for" only if MaxPreps is honouring the date at all. Proof of that is any
+    scan in this run that got games for exactly the date it requested. Without
+    that proof, the scan stays failed.
+    """
+    dates_honoured = any(
+        r.scoreboard_ok
+        and not r.error
+        and r.metrics["links_seen"] - r.metrics["wrong_sport"] > r.metrics["wrong_date"]
+        for r in results
+    )
+    if not dates_honoured:
+        return
+    for result in results:
+        if result.error == OTHER_DATES_ERROR and result.served_date:
+            result.error = None
+            logging.info(
+                "%s %s | no games scheduled (MaxPreps showed %s instead)",
+                result.config.key, result.date_value, fmt_mdy(result.served_date),
+            )
 
 
 def process_sport_date(
@@ -1559,16 +1640,26 @@ def process_sport_date(
         html = fetch_scoreboard(page, url)
     except Exception as exc:  # noqa: BLE001
         result.error = f"scoreboard fetch failed: {exc}"
+        result.refusals = int(isinstance(exc, SourceAccessError))
         return result
 
     result.scoreboard_ok = True
-    games, discovery = discover_games(html, day)
+    games, discovery = discover_games(html, day, config)
     result.metrics["links_seen"] = discovery["links_seen"]
+    result.metrics["wrong_sport"] = discovery["wrong_sport"]
     result.metrics["wrong_date"] = discovery["wrong_date"]
     result.metrics["non_ms_url"] = discovery["non_ms"]
     result.metrics["games_found"] = len(games)
-    if discovery["links_seen"] and discovery["wrong_date"] == discovery["links_seen"]:
-        result.error = "Scoreboard returned only other dates; requested-date coverage is unknown"
+    own_links = discovery["links_seen"] - discovery["wrong_sport"]
+    if discovery["wrong_sport"] and not own_links:
+        result.error = "Scoreboard returned a different sport or gender; coverage is unknown"
+        return result
+    if own_links and discovery["wrong_date"] == own_links:
+        # Either no games that day or a scoreboard that ignored the date.
+        # confirm_empty_dates() decides once the whole run is available.
+        result.error = OTHER_DATES_ERROR
+        served = scoreboard_served_date(html)
+        result.served_date = served if served != day else None
         return result
 
     if max_games and len(games) > max_games:
@@ -1579,14 +1670,24 @@ def process_sport_date(
         games = games[:max_games]
 
     bucket: Dict[str, Qualifier] = {}
-    for game_url in games:
+    for index, game_url in enumerate(games):
         try:
             for item in process_game(
                 page, config, game_url, result.metrics, ms_players_only=ms_players_only
             ):
                 merge_qualifier(bucket, item)
+            result.refusals = 0
+        except SourceAccessError as exc:
+            result.metrics["games_failed"] += 1
+            result.refusals += 1
+            logging.error("Refused: %s", exc)
+            if result.refusals >= MAX_CONSECUTIVE_REFUSALS:
+                # The untried games are failures too: coverage must say so.
+                result.metrics["games_failed"] += len(games) - index - 1
+                break
         except Exception:  # noqa: BLE001
             result.metrics["games_failed"] += 1
+            result.refusals = 0
             logging.exception("Failed processing game: %s", game_url)
         random_delay()
 
@@ -1684,6 +1785,7 @@ def run_scrape(
         )
 
         page = context.new_page()
+        refusals = 0
         try:
             if use_login:
                 login_if_needed(context)
@@ -1692,17 +1794,36 @@ def run_scrape(
                     if skip_offseason and day.month not in config.season_months:
                         logging.debug("Skipping %s on %s (out of season)", config.key, day)
                         continue
+                    if refusals >= MAX_CONSECUTIVE_REFUSALS:
+                        results.append(
+                            SportDateResult(
+                                config=config,
+                                date_value=fmt_mdy(day),
+                                metrics=new_metrics(),
+                                error="not attempted: MaxPreps is refusing access",
+                                refusals=1,
+                            )
+                        )
+                        continue
                     result = process_sport_date(
                         page, config, day, max_games, ms_players_only=ms_players_only
                     )
+                    refusals = result.refusals if result.scoreboard_ok or not result.refusals else refusals + 1
+                    if refusals >= MAX_CONSECUTIVE_REFUSALS:
+                        logging.error("MaxPreps refused %s requests in a row; stopping.", refusals)
                     results.append(result)
                     qualifiers.extend(result.qualifiers)
-                    if result.error:
+                    if result.error and not result.served_date:
                         logging.error("%s %s: %s", config.key, result.date_value, result.error)
         finally:
             page.close()
             context.close()
             browser.close()
+
+    confirm_empty_dates(results)
+    for result in results:
+        if result.error and result.served_date:
+            logging.error("%s %s: %s", result.config.key, result.date_value, result.error)
 
     merged: Dict[str, Qualifier] = {}
     for item in qualifiers:
@@ -1771,6 +1892,11 @@ def build_body(
         lines.append("Source collection is incomplete. Results below cover only successfully collected data.")
     elif coverage == "not_applicable":
         lines.append("No in-season sport/date scans were applicable.")
+    if any(r.refusals for r in results):
+        lines.append(
+            "MaxPreps refused the scraper's requests (see the run summary for the HTTP status). "
+            "This is a block on MaxPreps' side, not a scraper crash; it needs MaxPreps' permission to resolve."
+        )
 
     if not reported:
         if coverage == "complete":
@@ -1835,6 +1961,9 @@ def build_body(
         metrics = result.metrics
         if not metrics["games_found"] and not metrics["links_seen"]:
             continue
+        if result.served_date:
+            summary.append(f"{result.config.key} {result.date_value}: no games scheduled")
+            continue
         summary.append(
             f"{result.config.key} {result.date_value}: "
             f"{metrics['games_found']} MS game(s) on date, "
@@ -1872,6 +2001,8 @@ def build_subject(
         prefix += f"{label} – "
     coverage = coverage_state(results)
     if coverage == "failed":
+        if all(r.refusals for r in results):
+            return f"{prefix}FAILED – MaxPreps Refused Access – {end}"
         return f"{prefix}FAILED – Top Performers Source Collection – {end}"
     if coverage == "partial":
         return f"{prefix}PARTIAL – Top Performers – {end} ({len(reported)} new/updated; incomplete coverage)"

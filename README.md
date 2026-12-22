@@ -46,8 +46,11 @@ Raise `--days` if your stats routinely land later than four days.
 
 ## Supported Sports
 
-Boys and girls are separate entries because MaxPreps distinguishes them with a
-`?gender=` parameter on a shared slug:
+Boys and girls are separate entries. For basketball, soccer and lacrosse the bare
+path is the boys board and girls live under an extra segment, e.g.
+`/ms/basketball/girls/scores/`. MaxPreps ignores a `?gender=` parameter. Every
+game link is checked against the sport and gender being scanned, so one can never
+be reported as the other.
 
 | Key | Scoreboard | In-season months |
 | --- | --- | --- |
@@ -304,18 +307,19 @@ qualifiers from partial scans are still recorded only after their email sends.
 both the log and coverage report. Isolated tests require no browser installation,
 mail credentials or network: `python -m unittest discover -s tests -v`.
 
-The October 27 incident was a source-access failure: all twelve existing browser
-scoreboard requests returned HTTP 406. The public robots file allows the tested
-scoreboard path, but that does not override HTTP refusal. 401/403/406 responses
-now stop that request without repeated attempts; they remain errors. Blank 200
-pages without recognizable game links or an explicit empty state also fail.
-No proxy, new authentication, alternate identity or query bypass is used. A
-source-supported access resolution is required before collection can recover;
-no historical catch-up email or expanded date window is automatic.
+#### Access refusals
 
-A bounded local diagnostic of the unchanged football URL returned 200 after a
-server redirect dropped `gender=boys`, but the page title showed October 29 for
-an October 26 request. A scoreboard containing only other dates now fails
-coverage rather than implying an empty requested date. This local response does
-not establish recovery on the hosted Actions runner; no alternate query path
-has been adopted.
+MaxPreps refused every request with HTTP 406 on October 27, 2026 and has
+answered every request from the scheduled job with HTTP 403 since December 5.
+Its terms of use prohibit robots and scrapers without permission, so this is
+MaxPreps' decision and the scraper does not try to get around it. After three
+refusals in a row the run stops asking, marks the remaining scans failed, and the email subject says
+`MaxPreps Refused Access`. Collection resumes when MaxPreps allows access
+(contact: legal@playonsports.com or support.maxpreps.com).
+
+#### Days without games
+
+Asked for a day with no games, MaxPreps shows a different game day and names it
+in the page title. That counts as "no games scheduled" only when another scan
+in the same run got games for the exact date it asked for, which proves the date
+is being honoured. Otherwise the scan is reported as failed.
